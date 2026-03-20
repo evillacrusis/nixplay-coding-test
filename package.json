@@ -1,0 +1,23 @@
+{
+  "name": "emil-villacrusis-nixplay-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evillacrusis/nixplay-coding-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/evillacrusis/nixplay-coding-test/issues"
+  },
+  "homepage": "https://github.com/evillacrusis/nixplay-coding-test#readme",
+  "description": ""
+}

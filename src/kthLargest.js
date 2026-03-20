@@ -14,9 +14,11 @@ function findKthLargest(nums, k) {
     if (k < 1 || k > nums.length) {
         throw new Error("Invalid input k");
     }
+    // Work on a copy to avoid mutating the caller's array
+    const copy = nums.slice();
     // Convert kth largest to index in sorted order
-    const target = nums.length - k;
-    return quickSelect(nums, 0, nums.length - 1, target);
+    const target = copy.length - k;
+    return quickSelect(copy, 0, copy.length - 1, target);
 }
 
 function quickSelect(nums, left, right, target) {
@@ -46,7 +48,7 @@ function partition(nums, left, right) {
             i++;
         }
     }
-    
+
     // Place pivot in its correct sorted position
     [nums[i], nums[right]] = [nums[right], nums[i]];
     return i;
